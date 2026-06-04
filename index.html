@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LEVELUP RPG</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Splash -->
+
+<div id="splash">
+
+    <div class="logoContainer">
+
+        <div class="logoA">
+            A
+        </div>
+
+        <h1>ASTIADO</h1>
+
+        <p>LEVELUP RPG</p>
+
+    </div>
+
+</div>
+
+<!-- APP -->
+
+<div id="app" class="hidden">
+
+<header class="header">
+
+    <div>
+
+        <h1>⚡ LEVELUP</h1>
+
+        <span id="rankText">
+        Recluta
+        </span>
+
+    </div>
+
+    <div class="levelBadge">
+
+        Nivel
+        <span id="level">
+        1
+        </span>
+
+    </div>
+
+</header>
+
+<!-- XP -->
+
+<section class="xpCard">
+
+    <div class="xpTop">
+
+        <span>
+        XP Total
+        </span>
+
+        <span id="xpText">
+        0 XP
+        </span>
+
+    </div>
+
+    <div class="progress">
+
+        <div id="xpBar"></div>
+
+    </div>
+
+</section>
+
+<!-- Estadísticas rápidas -->
+
+<section class="quickStats">
+
+    <div class="statCard">
+
+        <h3 id="streak">
+        0
+        </h3>
+
+        <p>🔥 Racha</p>
+
+    </div>
+
+    <div class="statCard">
+
+        <h3 id="completedToday">
+        0
+        </h3>
+
+        <p>✅ Hoy</p>
+
+    </div>
+
+    <div class="statCard">
+
+        <h3 id="achievementCount">
+        0
+        </h3>
+
+        <p>🏆 Logros</p>
+
+    </div>
+
+</section>
+
+<!-- Hábitos -->
+
+<section id="homeView">
+
+    <div class="sectionHeader">
+
+        <h2>
+        🎯 Misiones
+        </h2>
+
+        <span id="habitCounter">
+        0 hábitos
+        </span>
+
+    </div>
+
+    <div id="habitList"></div>
+
+</section>
+
+<!-- Logros -->
+
+<section
+id="achievementsView"
+class="hidden">
+
+    <h2 class="sectionTitle">
+        🏆 Logros
+    </h2>
+
+    <div id="achievementList"></div>
+
+</section>
+
+<!-- Estadísticas -->
+
+<section
+id="statsView"
+class="hidden">
+
+    <div class="panel">
+
+        <h2>
+        📊 Estadísticas
+        </h2>
+
+        <p>
+        XP Total:
+        <span id="statsXP">0</span>
+        </p>
+
+        <p>
+        Hábitos completados:
+        <span id="statsCompleted">0</span>
+        </p>
+
+        <p>
+        Mejor racha:
+        <span id="statsBest">0</span>
+        </p>
+
+        <p>
+        Nivel actual:
+        <span id="statsLevel">1</span>
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Ajustes -->
+
+<section
+id="settingsView"
+class="hidden">
+
+    <div class="panel">
+
+        <h2>
+        ⚙️ Ajustes
+        </h2>
+
+        <button id="exportBtn">
+
+            💾 Exportar Datos
+
+        </button>
+
+        <button id="importBtn">
+
+            📂 Importar Datos
+
+        </button>
+
+        <input
+        type="file"
+        id="importFile"
+        hidden>
+
+        <button id="resetBtn">
+
+            🗑️ Reiniciar Todo
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Botón flotante -->
+
+<button id="addBtn">
+
+➕
+
+</button>
+
+<!-- Modal -->
+
+<div
+id="modal"
+class="modal hidden">
+
+    <div class="modalContent">
+
+        <h2>
+
+        Nuevo Hábito
+
+        </h2>
+
+        <input
+        id="habitName"
+        placeholder="Nombre">
+
+        <input
+        id="habitIcon"
+        placeholder="Emoji">
+
+        <input
+        id="habitXP"
+        type="number"
+        placeholder="XP">
+
+        <button id="saveHabit">
+
+            Guardar
+
+        </button>
+
+        <button id="cancelHabit">
+
+            Cancelar
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Toast -->
+
+<div id="toast"></div>
+
+<!-- Navegación -->
+
+<nav>
+
+<button id="homeTab">
+
+🏠
+
+</button>
+
+<button id="achievementsTab">
+
+🏆
+
+</button>
+
+<button id="statsTab">
+
+📊
+
+</button>
+
+<button id="settingsTab">
+
+⚙️
+
+</button>
+
+</nav>
+
+<script src="app.js"></script>
+
+</body>
+</html>
